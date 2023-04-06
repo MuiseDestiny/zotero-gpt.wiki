@@ -23,7 +23,10 @@ Using the provided context information, write a comprehensive reply to the given
 Make sure to cite results using [number] notation after the reference.
 If the provided context information refer to multiple subjects with the same name, write separate answers for each subject.
 Use prior knowledge only if the given context didn't provide enough information.
-Answer the question: ```js
+Answer the question: 
+
+```js
 window.gptInputString 
 ```
+
 Reply in 简体中文

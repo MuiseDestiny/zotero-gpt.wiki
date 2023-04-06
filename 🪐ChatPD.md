@@ -13,7 +13,8 @@ Zotero.ZoteroGPT.utils.getRelatedText(
 
 ```
 ---------------------
-Current date: ```js
+Current date: 
+```js
 String(new Date())
 ```.
 Using the provided context information, write a comprehensive reply to the given query.

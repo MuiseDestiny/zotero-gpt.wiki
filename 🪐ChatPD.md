@@ -1,7 +1,9 @@
 #🪐ChatPDF[pos=0][color=#22a6f2]
 
 You are a helpful assistant. Context information is below.
+
 ---------------------
+
 ```js
 
 window.gptInputString = Zotero.ZoteroGPT.views.inputContainer.querySelector("input").value

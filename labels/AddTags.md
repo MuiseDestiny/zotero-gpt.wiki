@@ -9,7 +9,7 @@ JSON.stringify(Zotero.ZoteroStyle.data.views.tagsUI.plainTags.slice(0, 20))
 ```js
 ZoteroPane.getSelectedItems()[0].getField("abstractNote")
 ```
---
+---
 请你帮我根据我已有的嵌套标签，分析出我该给这篇文献添加什么嵌套标签，请你推荐三个，并给我一段代码，这段代码将在Zotero里执行，下面是示例代码：
 const tags = ["#tag1/tag2/tag3", "#tag1/tag2/tag3", "#tag1/tag2/tag3"]
 item = ZoteroPane.getSelectedItems()[0]

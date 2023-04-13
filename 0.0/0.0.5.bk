@@ -1,6 +1,0 @@
-## 0.0.5: 连续对话支持  
-* 连续对话，生命周期为：[打开Zotero问的第一句话（包括标签命令生成的提问），关闭Zotero]
-
-![8beb99d64bee25beb240936d12d55da](https://user-images.githubusercontent.com/51939531/228716397-8cd029b0-dbc6-4e64-980a-1698a6b45364.png)
-
-![image](https://user-images.githubusercontent.com/51939531/228716414-cc9cc4d3-757b-48a1-afe0-68e18d1d029d.png)

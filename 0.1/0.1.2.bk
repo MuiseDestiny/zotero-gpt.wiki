@@ -1,9 +1,0 @@
-## 0.1.2: 支持简单markdown  
-* 支持MD
-* 支持ctrl+鼠标滚轮缩放
-* 输入中文回车成英文时，避免触发请求
-
-![image](https://user-images.githubusercontent.com/51939531/230750003-8ab3ff23-6000-40c3-85ed-704fb2638797.png)
-
-![image](https://user-images.githubusercontent.com/51939531/230750117-b5a85bfe-e699-48be-9ed5-d39e8bd80879.png)
-

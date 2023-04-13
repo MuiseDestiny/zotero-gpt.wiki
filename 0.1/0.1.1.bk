@@ -1,9 +1,0 @@
-## 0.1.1: 输出模拟光标效果  
-* 你可以输入/help来查看当前支持的命令和插件的基本用法。
-* 为流式输出添加光标动画（配置密钥后的）
-* 支持设置temperature、api、model、secretKey
-
-![image](https://user-images.githubusercontent.com/51939531/230702746-39117c86-eb8c-41cd-8cdb-b0d214c04690.png)
-
-
-![image](https://user-images.githubusercontent.com/51939531/230702670-bf7c67d2-4939-41c6-9322-9322882d9ffe.png)

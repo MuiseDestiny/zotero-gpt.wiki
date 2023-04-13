@@ -1,1 +1,205 @@
 
+# 0.1.5  
+
+## 0.1.5: 优化UI细节，支持宽度调节  
+* UI优化
+* `/width 50%`宽度调节
+
+
+
+  
+# 0.1.4  
+
+## 0.1.4: Add SearchItems  
+在Zotero-GPT-Helper就绪的情况下，你可以通过选择一个分类下所有条目，然后问一个问题
+
+GPT会返回给你你想找的条目
+
+下方引用序号，点击后定位到该条目
+
+长按`SearchItems`定制化你自己的Prompt
+
+**用自然语言搜索你的文献**
+
+![image](https://user-images.githubusercontent.com/51939531/231054697-7fb9ffe7-9d40-43c4-8963-b15d507de0a1.png)
+
+
+原理：
+[在这里复制](https://github.com/MuiseDestiny/zotero-gpt/blob/bootstrap/labels/SearchItems.txt)
+
+#🔍SearchItems[position=9][color=#ED5629]
+
+现在你是一个数据库系统，下面是一些JSON信息，每个JSON对应Zotero一篇文献：
+
+---
+
+```js
+window.gptInputString = Zotero.ZoteroGPT.views.inputContainer.querySelector("input").value
+Zotero.ZoteroGPT.views.messages = [];
+
+Zotero.ZoteroGPT.utils.getRelatedText(
+"127.0.0.1:5000", window.gptInputString 
+)
+
+```
+
+---
+
+我现在在寻找一篇文献，它很可能就在我上面给你的文献之中。下面是对我想找的文献的描述：
+```js
+window.gptInputString 
+```
+
+请你回答最有可能是哪几篇文献，请同时给出最可能的一篇。
+
+Reply in 简体中文
+
+
+
+  
+# 0.1.3  
+
+## 0.1.3: 修复bug，支持长文本输入，输出框文字缩放  
+* `Ctrl + Enter` 会执行第一个命令标签，适用情景，输入一段话，用AskPDF执行
+* `Shift + Enter` 会进入长文本输入框模式
+* Ctrl + 鼠标滚轮缩放：当鼠标在输出框，缩放输出框内容（[50](https://github.com/MuiseDestiny/zotero-gpt/pull/50)），不在输出框，缩放整个UI
+* 支持进行设置代理API，快捷设置`/api https://api.openai.com/v1`，注意以v1结尾，结尾不是`/`
+* 新增预设命令[AskClipboard](https://github.com/MuiseDestiny/zotero-gpt/blob/bootstrap/labels/AskClipboard.txt)，目的是你可以从任何地方复制文字，回到Zotero向GPT提问，你需要输入你的问题，然后点击AskClipboard即可
+* 其它Bug修复，如文字无法复制
+* 同步更新zotero-gpt-helper
+
+**若用用AskPDF，请同步更新zotero-gpt-helper**
+
+
+![image](https://user-images.githubusercontent.com/51939531/230878936-ceb7734e-33c9-4a1d-9c87-9cfe0b4e32d0.png)
+
+![image](https://user-images.githubusercontent.com/51939531/230879887-2a701606-bea8-49bb-bf2b-e5a53d83a5b9.png)
+
+
+
+
+  
+# 0.1.2  
+
+## 0.1.2: 支持简单markdown  
+* 支持MD
+* 支持ctrl+鼠标滚轮缩放
+* 输入中文回车成英文时，避免触发请求
+
+![image](https://user-images.githubusercontent.com/51939531/230750003-8ab3ff23-6000-40c3-85ed-704fb2638797.png)
+
+![image](https://user-images.githubusercontent.com/51939531/230750117-b5a85bfe-e699-48be-9ed5-d39e8bd80879.png)
+
+
+
+
+  
+# 0.1.1  
+
+## 0.1.1: 输出模拟光标效果  
+* 你可以输入/help来查看当前支持的命令和插件的基本用法。
+* 为流式输出添加光标动画（配置密钥后的）
+* 支持设置temperature、api、model、secretKey
+
+![image](https://user-images.githubusercontent.com/51939531/230702746-39117c86-eb8c-41cd-8cdb-b0d214c04690.png)
+
+
+![image](https://user-images.githubusercontent.com/51939531/230702670-bf7c67d2-4939-41c6-9322-9322882d9ffe.png)
+
+
+
+  
+# 0.1.0  
+
+## 0.1.0: 请回答，PDF  
+
+![image](https://user-images.githubusercontent.com/51939531/230597420-3631023b-1d39-4c52-a04a-53c3774be36b.png)
+
+
+如想实现此功能，需要部署一个本地服务，具体参考README
+
+它用于连接 `Python` 的 `llama_index` 和 `Zotero GPT` 插件
+
+https://github.com/MuiseDestiny/zotero-gpt/blob/bootstrap/README.md#ask-pdf
+
+
+
+  
+# 0.0.7  
+
+## 0.0.7: 修复唤醒溢出；增加免费API；增加自动显示界面提示  
+
+
+![image](https://user-images.githubusercontent.com/51939531/229682978-a428f292-79f2-4d1a-befe-0841a94d82a6.png)
+
+
+
+  
+# 0.0.6  
+
+## 0.0.6: 提供无需密钥配置的API  
+为了让更多的人体验本插件。本次更新，提供一个非官方API。
+
+你配置了密钥，那么，还是调用官方API消耗费用。
+
+你没有配置密钥，会调用有个免费的API（网络环境可以是大陆）。
+
+安装即可使用的API，每天每个IP 50次问答机会。
+
+免费模式下，由于限制，如果回答内容过长，请输入continue进行自动拼接回答内容。
+
+安装此版本，你可以在不配置GPT密钥的情况下，试用GPT服务。
+
+
+
+  
+# 0.0.5  
+
+## 0.0.5: 连续对话支持  
+* 连续对话，生命周期为：[打开Zotero问的第一句话（包括标签命令生成的提问），关闭Zotero]
+
+![8beb99d64bee25beb240936d12d55da](https://user-images.githubusercontent.com/51939531/228716397-8cd029b0-dbc6-4e64-980a-1698a6b45364.png)
+
+![image](https://user-images.githubusercontent.com/51939531/228716414-cc9cc4d3-757b-48a1-afe0-68e18d1d029d.png)
+
+
+
+  
+# 0.0.4  
+
+## 0.0.4: 支持设置GPT模型  
+![image](https://user-images.githubusercontent.com/51939531/228419446-78474a45-f2b0-4aad-8f29-fd288d73d8d3.png)
+
+
+
+  
+# 0.0.3  
+
+## 0.0.3: 流式响应  
+* 大幅度提升响应速度
+
+
+
+  
+# 0.0.2  
+
+## 0.0.2  
+
+
+
+
+  
+# 0.0.1  
+
+## 0.0.1: 你好，GPT  
+注意：
+此插件，面向具有一定编程基础的用户
+
+
+![image](https://user-images.githubusercontent.com/51939531/228167029-e61614e0-d94c-4932-8e52-a0a5970140ae.png)
+
+![image](https://user-images.githubusercontent.com/51939531/228167825-3cb03087-7e95-4fbb-af63-aa7fcef541fc.png)
+
+
+
+  

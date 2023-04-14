@@ -4,6 +4,8 @@
 ## 0.2.0: 无需helper，修复优化免费接口，一些优化  
 **注意：AskPDF需要配置密钥！**
 
+代理API/官方API在本插件均测试通过，任何问题请首先找自己账号原因。
+
 ![image](https://user-images.githubusercontent.com/51939531/232027729-a28e189c-7d2f-4031-bf5b-fcc32d0c2f3e.png)
 
 

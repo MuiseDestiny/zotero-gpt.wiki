@@ -37,8 +37,10 @@
   } 
 }
 ```
-这是因为你目前的API调用额度已经耗尽（或过期）了，解决方案  
-* 若你正在使用官方接口，请注册新账户，继续白嫖5美元免费额度。或者自己绑定付款方式进行付款
+这是因为你目前的API调用额度已经耗尽（或过期）了，参考官方回复[openai help articles](https://help.openai.com/en/articles/6891831-error-code-429-you-exceeded-your-current-quota-please-check-your-plan-and-billing-details)  
+
+解决方案  
+* 若你正在使用官方接口，请注册新账户，继续白嫖5美元免费额度。或者自己绑定付款方式
 * 若使用其他来源的接口和秘钥，自己核对秘钥，或联系购买时的商家
 
 ### 2.3 Invalid URL

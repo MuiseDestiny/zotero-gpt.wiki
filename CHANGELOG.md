@@ -7,6 +7,10 @@
 * 滚动条自动滚动到新增加行
 * 增加免费API
 
+https://user-images.githubusercontent.com/51939531/232282194-0b22f43b-c3b0-470a-b9d3-3f1644d6f60f.mp4
+
+
+
 
 
   

@@ -5,6 +5,9 @@
 * 友好化错误提示
 * 修复pdf解析失败
 * 增加  命令方便反馈错误
+* 去除 Zotero 启动弹窗
+
+
 
 ![image](https://user-images.githubusercontent.com/51939531/232471978-58c45c69-62f9-4ade-a71b-c6ad19bfaeb4.png)
 

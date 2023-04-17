@@ -5,11 +5,15 @@
 * 友好化错误提示
 * 修复pdf解析失败
 * 增加  命令方便反馈错误
+* 增加  将key快速重置为默认，比如清除 
 * 去除 Zotero 启动弹窗
 
 
 
 ![image](https://user-images.githubusercontent.com/51939531/232471978-58c45c69-62f9-4ade-a71b-c6ad19bfaeb4.png)
+
+![image](https://user-images.githubusercontent.com/51939531/232472835-5bfad24d-542e-4cd7-bb89-6c32404f2581.png)
+
 
 
 

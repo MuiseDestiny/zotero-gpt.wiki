@@ -1,4 +1,26 @@
 
+# 0.2.5  
+
+## 0.2.5  
+* 命令提示
+* 增加chatNumber、relatedNumber命令，前者设置历史对话数量，后者设置AskPDF依据数量
+* 网络请求超时报错提醒
+* 新增trigger参数，当你输入包含关键词自动触发对应标签
+* 命令标签内部代码支持  包裹
+* 标签分为：内置标签+用户自定义标签。内置不可删除只可修改，比如修改颜色触发词等。
+
+**trigger根据你的提问喜好设置，支持正则表达式**
+
+
+![image](https://user-images.githubusercontent.com/51939531/233056657-729b5a26-4968-4658-b69e-34ddb296e583.png)
+
+![image](https://user-images.githubusercontent.com/51939531/233057083-7a1aa617-40fe-4d1f-b62e-39b07640349e.png)
+
+
+
+
+
+  
 # 0.2.4  
 
 ## 0.2.4  

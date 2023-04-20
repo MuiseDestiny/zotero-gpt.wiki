@@ -16,9 +16,15 @@
 
 **一个充满惊喜，精心设计的版本**
 
+**GPT Meet Better Notes**
+
 ![image](https://user-images.githubusercontent.com/51939531/233056657-729b5a26-4968-4658-b69e-34ddb296e583.png)
 
 ![image](https://user-images.githubusercontent.com/51939531/233057083-7a1aa617-40fe-4d1f-b62e-39b07640349e.png)
+
+空行空格唤醒
+
+![image](https://user-images.githubusercontent.com/51939531/233318152-b9aa695f-bf24-4bed-a179-f4b36922a681.png)
 
 
 

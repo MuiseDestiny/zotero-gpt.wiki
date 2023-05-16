@@ -1,16 +1,18 @@
 
 # 0.2.9  
 
-## 0.2.9: 加入快捷按钮  
+## 0.2.9: 加入快捷按钮，文本复制  
 但是可以关闭（默认开启）：
 **重启Zotero生效**
 
-![image](https://github.com/MuiseDestiny/zotero-gpt/assets/51939531/01272026-d6b1-4138-9af0-f1654c69259f)
-
+![image](https://github.com/MuiseDestiny/zotero-gpt/assets/51939531/5536e5d1-0b96-4811-bab3-24fb19b98dba)
 
 ![image](https://github.com/MuiseDestiny/zotero-gpt/assets/51939531/fb2cf6bd-3b4d-434c-82d3-df7475781d9b)
 
 ![image](https://github.com/MuiseDestiny/zotero-gpt/assets/51939531/a47321ff-173e-4aab-abf8-c6b8070bd7aa)
+
+![image](https://github.com/MuiseDestiny/zotero-gpt/assets/51939531/d0fa00d9-e3fc-424b-86dd-34fc6936e673)
+
 
 
 

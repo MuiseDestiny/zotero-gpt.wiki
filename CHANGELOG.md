@@ -2,7 +2,10 @@
 # 1.2.3  
 
 ## 1.2.3  
-- 重构设置界面
+- 重构设置界面，更容易理解
+
+![image](https://github.com/user-attachments/assets/82f99d42-fad4-4a0a-b942-e44b8c967f39)
+
 
 
 

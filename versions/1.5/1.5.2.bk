@@ -1,2 +1,6 @@
 ## 1.5.2: Tag menu  
+- 修复Markdown渲染错误，比如当使用---时，前面全部成为标题等
+- 为标签添加右键菜单，方便删除/重置/**分享**标签
+
+<img width=770 alt=image src=https://github.com/user-attachments/assets/afe20c9f-e7fa-4549-a320-2ffa9c89db0b>
 

@@ -1,4 +1,12 @@
 
+# 2.0.2  
+
+## 2.0.2: AI大纲  
+视频介绍：https://www.bilibili.com/video/BV1AkKDzEEPb/?spm_id_from=333.1387.0.0
+
+
+
+  
 # 1.8.8  
 
 ## 1.8.8  

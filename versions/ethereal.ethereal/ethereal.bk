@@ -1,21 +1,27 @@
-## Awesome GPT：下载与后续更新说明  
-## 下载与安装
+## Awesome GPT · 下载与更新 / Download & Updates  
+## 简体中文
 
-**[下载 Awesome GPT（XPI 安装包）](https://gitee.com/MuiseDestiny/plugins/raw/master/zotero-gpt.xpi)**
+[下载插件](https://gitee.com/MuiseDestiny/plugins/raw/master/zotero-gpt.xpi) · [使用文档](https://plugins.muisedestiny.xyz/docs/gpt)
 
-下载后，在 Zotero 的「工具 → 插件」中，选择「从文件安装插件」，选中下载的  文件即可安装。
+下载  文件，在 Zotero「工具 → 插件」中点击右上角齿轮，选择「从文件安装插件」。
 
-本条 Release 不附带 XPI 文件。GitHub 自动生成的 Source code 压缩包不是插件安装包，请使用上面的下载链接。
+安装后，在 Zotero「设置 → GPT Pro」右上角可**检查更新**。
 
-## 后续更新
+使用方法见文档，其中 **Pro 功能**需[购买](https://plugins.muisedestiny.xyz/)并[激活](https://plugins.muisedestiny.xyz/guide)。
 
-已安装插件的用户，请通过 **Awesome GPT 设置界面右上角的更新入口**获取最新版本。
+请使用上方下载链接；Source code 压缩包不是插件安装包。
 
-GitHub Releases 可能不会同步发布后续更新，请以插件内提供的更新为准。
+---
 
-## 文档与反馈
+## English
 
-- [完整功能介绍与使用文档](https://plugins.muisedestiny.xyz/docs/gpt)
-- [了解与加入 Pro](https://plugins.muisedestiny.xyz/)
-- 问题反馈请提交 Issue，本仓库不接受 Pull Request。
+[Download](https://gitee.com/MuiseDestiny/plugins/raw/master/zotero-gpt.xpi) · [Documentation](https://plugins.muisedestiny.xyz/docs/gpt)
+
+Download the  file. In Zotero, open Tools → Plugins, click the gear icon in the upper-right corner, and choose Install Plugin From File.
+
+After installation, **check for updates** in the upper-right corner of Zotero Settings → GPT Pro.
+
+See the documentation for usage. **Pro features** require [purchase](https://plugins.muisedestiny.xyz/) and [activation](https://plugins.muisedestiny.xyz/guide).
+
+Use the download link above; Source code archives are not plugin installers.
 

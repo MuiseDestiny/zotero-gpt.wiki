@@ -1,7 +1,7 @@
 
 # ethereal  
 
-## Awesome GPT · 下载与更新 / Download & Updates  
+## Download & Updates  
 ## 简体中文
 
 [下载插件](https://gitee.com/MuiseDestiny/plugins/raw/master/zotero-gpt.xpi) · [使用文档](https://plugins.muisedestiny.xyz/docs/gpt)
